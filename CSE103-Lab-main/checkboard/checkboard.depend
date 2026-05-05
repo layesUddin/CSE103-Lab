@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1691777393 source:c:\users\layes\desktop\checkboard\main.c
+	<stdio.h>
+	<stdlib.h>
+

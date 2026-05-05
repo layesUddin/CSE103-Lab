@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1693236065 source:m:\ewu\layes cse 103\malloc & free\main.c
+	<stdio.h>
+	<stdlib.h>
+

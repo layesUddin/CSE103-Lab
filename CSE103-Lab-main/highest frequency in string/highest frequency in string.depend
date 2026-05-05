@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1692995048 source:m:\ewu\layes cse 103\highest frequency in string\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

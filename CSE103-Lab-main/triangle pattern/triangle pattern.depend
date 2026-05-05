@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1691775093 source:c:\users\layes\desktop\triangle pattern\main.c
+	<stdio.h>
+	<stdlib.h>
+

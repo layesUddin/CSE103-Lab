@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1692816736 source:m:\ewu\layes cse 103\planets string\main.c
+	<stdio.h>
+	<stdlib.h>
+

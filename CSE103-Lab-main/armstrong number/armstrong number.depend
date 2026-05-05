@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1691686892 source:c:\users\layes\desktop\armstrong number\main.c
+	<stdio.h>
+	<stdlib.h>
+

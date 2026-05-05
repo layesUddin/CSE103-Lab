@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1376886983 source:h:\final project on c++\bank account management\main.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	<conio.h>
+	<cstdlib>
+

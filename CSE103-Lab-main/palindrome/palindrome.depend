@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1693047807 source:m:\ewu\layes cse 103\palindrome\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1694357543 source:m:\ewu\layes cse 103\search key\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+

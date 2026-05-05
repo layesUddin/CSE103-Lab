@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1693037742 source:m:\ewu\layes cse 103\vowel count\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

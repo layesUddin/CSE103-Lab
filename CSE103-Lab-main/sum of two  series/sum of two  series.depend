@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1692030323 source:m:\ewu\layes cse 103\sum of two  series\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+

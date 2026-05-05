@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1693032538 source:m:\ewu\layes cse 103\smallest an largest string\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
